@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application Form</title>
+</head>
+<body>
+  <h1>Job Application Form</h1>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <p>
+        <label for="full-name">Full Name:</label><br>
+        <input type="text" id="full-name" name="full_name" required>
+      </p>
+
+      <p>
+        <label for="contact-number">Contact Number:</label><br>
+        <input type="tel" id="contact-number" name="contact_number" required>
+      </p>
+
+      <p>
+        <label for="email-address">Email Address:</label><br>
+        <input type="email" id="email-address" name="email_address" required>
+      </p>
+
+      <p>
+        <label for="province">Province:</label><br>
+        <select id="province" name="province" required>
+          <option value="">-- Select Province --</option>
+          <option value="Koshi Province">Koshi Province</option>
+          <option value="Madhesh Province">Madhesh Province</option>
+          <option value="Bagmati Province">Bagmati Province</option>
+          <option value="Gandaki Province">Gandaki Province</option>
+          <option value="Lumbini Province">Lumbini Province</option>
+          <option value="Karnali Province">Karnali Province</option>
+          <option value="Sudurpashchim Province">Sudurpashchim Province</option>
+        </select>
+      </p>
+
+      <p>
+        <span>Gender:</span><br>
+        <input type="radio" id="gender-male" name="gender" value="Male" required>
+        <label for="gender-male">Male</label><br>
+
+        <input type="radio" id="gender-female" name="gender" value="Female">
+        <label for="gender-female">Female</label><br>
+
+        <input type="radio" id="gender-other" name="gender" value="Other">
+        <label for="gender-other">Other</label>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Qualifications &amp; Experience</legend>
+
+      <p>
+        <label for="education-level">Education Level:</label><br>
+        <select id="education-level" name="education_level" required>
+          <option value="">-- Select Education Level --</option>
+          <option value="High School / SEE (+2)">High School / SEE (+2)</option>
+          <option value="Bachelor's Degree">Bachelor's Degree</option>
+          <option value="Master's Degree">Master's Degree</option>
+          <option value="Doctorate / PhD">Doctorate / PhD</option>
+        </select>
+      </p>
+
+      <p>
+        <span>Skills:</span><br>
+        <input type="checkbox" id="skill-html" name="skills" value="HTML">
+        <label for="skill-html">HTML</label><br>
+
+        <input type="checkbox" id="skill-css" name="skills" value="CSS">
+        <label for="skill-css">CSS</label><br>
+
+        <input type="checkbox" id="skill-js" name="skills" value="JavaScript">
+        <label for="skill-js">JavaScript</label><br>
+
+        <input type="checkbox" id="skill-python" name="skills" value="Python">
+        <label for="skill-python">Python</label><br>
+
+        <input type="checkbox" id="skill-sql" name="skills" value="SQL / Databases">
+        <label for="skill-sql">SQL / Databases</label>
+      </p>
+
+      <p>
+        <label for="experience">Years of Experience:</label><br>
+        <select id="experience" name="years_of_experience" required>
+          <option value="">-- Select Years of Experience --</option>
+          <option value="Fresher / Less than 1 year">Fresher / Less than 1 year</option>
+          <option value="1 - 2 years">1 - 2 years</option>
+          <option value="3 - 5 years">3 - 5 years</option>
+          <option value="5+ years">5+ years</option>
+        </select>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Application Details</legend>
+
+      <p>
+        <label for="cover-letter">Cover Letter:</label><br>
+        <textarea id="cover-letter" name="cover_letter" rows="6" cols="50" placeholder="Write your cover letter here..." required></textarea>
+      </p>
+
+      <p>
+        <label for="cv-upload">CV/Resume Upload:</label><br>
+        <input type="file" id="cv-upload" name="cv_resume" accept=".pdf,.doc,.docx" required>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <p>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </p>
+  </form>
+</body>
+</html>
