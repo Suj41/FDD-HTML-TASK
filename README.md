@@ -46,7 +46,7 @@ After completing this task, students should be able to:
 
 ## Repository Structure
 
-```
+```text
 FDD-HTML-TASK
 │
 ├── README.md
