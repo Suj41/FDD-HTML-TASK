@@ -1,59 +1,37 @@
 # FDD HTML Assignment - Job Application Form
 
-## Objective
-Create a Job Application Form using HTML form elements and controls.
+## Student branch folder
+`SudipBranch`
 
-## Requirements
-The form must include the following fields:
+## File
+- `form.html` - Job Application Form created using HTML only.
 
-1. Full Name
-2. Contact Number
-3. Email Address
-4. Province (Select Option)
-5. Gender (Radio Button)
-6. Education Level (Select Option)
-7. Skills (Checkboxes)
-8. Years of Experience (Select Option)
-9. Cover Letter (Textarea)
-10. CV/Resume Upload (File Input)
+## Included form elements
+- Full Name
+- Contact Number
+- Email Address
+- Province dropdown (all 7 provinces of Nepal)
+- Gender radio buttons
+- Education Level dropdown
+- Skills checkboxes
+- Years of Experience dropdown
+- Cover Letter textarea
+- CV/Resume file input
+- Submit and Reset buttons
 
-## Instructions
+## How to view
+Open `SudipBranch/form.html` in a web browser.
 
-- Use only HTML.
-- Organize form fields properly using labels.
-- Use appropriate input types.
-- Provide at least 7 provinces in the Province dropdown.
-- Include a Submit button and Reset button.
-- Ensure the form is user-friendly and properly structured.
+## GitHub submission
+After extracting this ZIP into your local repository, run these commands from the repository folder:
 
-## Submission Guidelines
-
-1. Create your work in your assigned branch. Eg. YourNameBranch
-2. Commit changes with meaningful commit messages.
-3. Push your branch to GitHub.
-4. Create a Pull Request for review.
-
-## Learning Outcomes
-
-After completing this task, students should be able to:
-
-- Create HTML forms.
-- Use different input types.
-- Use radio buttons and checkboxes.
-- Create dropdown menus.
-- Upload files using forms.
-- Organize and structure web forms effectively.
-
-## Repository Structure
-
-```
-FDD-HTML-TASK
-│
-├── README.md
-└── YourNameBranch
-    ├── form.html
+```bash
+git checkout -b SudipBranch
+git add SudipBranch/form.html
+git commit -m "Add HTML job application form"
+git push -u origin SudipBranch
 ```
 
-## Deadline
+Then open your GitHub repository and create a Pull Request from `SudipBranch` into the required base branch.
 
-Submit your work before Dec 20, 2026.
+Note: The form is an HTML assignment demonstration. A real application needs a server-side endpoint to receive and process submitted form data; `action="#"` does not store applications.
