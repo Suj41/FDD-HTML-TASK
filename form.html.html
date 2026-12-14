@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>job application</title>
+    </head>
+    <body>
+        <h1 align="center">Job Application Form</h1>
+        <form action="#" method="post">           
+                    <label>Full Name *</label><br>
+                    <input type="text" id="fullname" name="fullname" size="40"
+                    placeholder="Enter your full name"  required>
+
+                    <br><br>
+                    <label>Contact Number *</label><br>
+                    <input type="tel" id="contact" name="contact" size="40"
+                    placeholder="Enter your contact number" autocomplete="tel" required>
+                    <br><br>
+                    <label>Email Address *</label><br>
+                    <input type="email" id="email" name="email" size="40"
+                    placeholder="Enter your email address" autocomplete="email" required>
+                    <br><br>
+
+                    <label>Province *</label><br>
+                    <select id="proviance" name="proviance" required>
+                        <option value="">-- Select Province --</option>
+                        <option value="koshi">Koshi</option>
+                        <option value="madhesh">Madhesh</option>
+                        <option value="bagmati">Bagmati</option>
+                        <option value="gandaki">Gandaki</option>
+                        <option value="lumbini">Lumbini</option>
+                        <option value="karnali">Karnali</option>
+                        <option value="sudurpashchim">Sudurpashchim</option>
+                    </select>
+
+                    <br><br>
+                        <legend>Gender *</legend>
+                        <input type="radio" id="male" name="gender" value="male" required>
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                        <input type="radio" id="other" name="gender" value="other">
+                        <label for="other">Other</label>
+               
+                    <br><br>
+
+               
+                <label for="education">Highest Level of Education *</label><br>
+                <select id="education" name="education" required>
+                    <option value="">-- Select Education Level --</option>
+                    <option value="slc">SLC</option>
+                    <option value="+2">+2</option>
+                    <option value="highschool">High School</option>
+                    <option value="bachelor">Bachelor's Degree</option>
+                    <option value="master">Master's Degree</option>
+                    <option value="phd">PhD</option>
+                </select>
+                <br><br>
+
+                
+                    <legend>Skills *</legend>
+                    <input type="checkbox" id="html" name="skills" value="html">
+
+                    <label for="html">HTML</label><br>
+                    <input type="checkbox" id="css" name="skills" value="css">
+                    
+                    <label for="css">CSS</label><br>
+                    <input type="checkbox" id="javascript" name="skills" value="javascript">
+                    
+                    <label for="javascript">JavaScript</label><br>
+                    <input type="checkbox" id="python" name="skills" value="python">
+                    
+                    <label for="python">Python</label><br>
+                    <input type="checkbox" id="other-skills" name="skills" value="other">
+                    
+                    <label for="other-skills">Other Skills</label><br>
+               
+                <br><br>
+                
+                <label for="experience">Years of Experience *</label><br>
+                    <select id="experience" name="experience" required>
+                        <option value="">-- Select Experience --</option>
+                        <option value="fresher">Fresher (no experience)</option>
+                        <option value="under1">Less than 1 year</option>
+                        <option value="1-2">1 to 2 years</option>
+                        <option value="3-5">3 to 5 years</option>
+                        <option value="over5">More than 5 years</option>
+                    </select>
+                <br><br>
+            
+            <br>
+           
+                <label for="cover-letter">Cover Letter</label><br>
+                <textarea id="cover-letter" name="cover-letter" rows="5" cols="50"
+                placeholder="Write your cover letter here..."></textarea>
+                <br><br>
+                <label for="resume">Upload Resume (PDF, DOC, DOCX, JPG, PNG) *</label><br>
+                <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx,.jpg,.png" required>
+
+            
+            <p align="center">
+                <input type="submit" value="Submit Application">
+                <input type="reset" value="Reset Form">
+            </p>
+        </form>
+    </body>
+</html>
