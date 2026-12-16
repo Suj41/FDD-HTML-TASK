@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Job Application Form </title>
+    </head>
+    <body>
+        <h1>Job Application Form </h1>    
+    
+        <form action =""method="">
+            <!-- Name -->
+            <label for= "name">Enter Name</label>
+            <input type ="text"name="name" id ="name"
+            placeholder="Aashika Khadka">
+
+            <br> <br>
+            <!-- Contact Number -->
+            <label for="contact">Contact Number</label>
+            <input type="tel" name="contact" id="contact"
+            placeholder="+977-9800667711" required>
+
+            <br> <br>
+            <label for ="email">Email</label>
+            <input type ="email"name="email" id="email"
+            placeholder="aashi@gmail.com" required>
+
+            <br> <br>
+            <!-- Province using Select option -->
+            <label for="province">Province</label>
+            <select name="province" id="province" required>
+                <option value="">Select Province</option>
+                <option value="Koshi">Koshi Province</option>
+                <option value="Madhesh">Madhesh Province</option>
+                <option value="Bagmati">Bagmati Province</option>
+                <option value="Gandaki">Gandaki Province</option>
+                <option value="Lumbini">Lumbini Province</option>
+                <option value="Karnali">Karnali Province</option>
+                <option value="Sudurpashchim">Sudurpashchim Province</option>
+            </select>
+
+            <br> <br>
+            <label for="gender">Gender</label>
+            <input type="radio" name="gender" id=""Female>
+            <label for="Female">Female</label>
+            <input type="radio" name="gender" id="male">
+            <label for="male">Male</label>
+
+            <br> <br>
+            <!-- Education Level using select option-->
+            <label for="education">Education Level</label>
+            <select name="education" id="education" required>
+                <option value="">Select Education Level</option>
+                <option value="SEE">SEE</option>
+                <option value="+2">+2 / Intermediate</option>
+                <option value="Bachelor">Bachelor's Degree</option>
+                <option value="Master">Master's Degree</option>
+                <option value="PhD">PhD</option>
+            </select>
+
+
+            <br> <br>
+            <!-- Skills using Checkboxes -->
+            <label for="skills">Skills</label>
+            <input type="checkbox" name="" id="">
+            <label for="">Python</label>
+            <input type="Checkbox" name="" id="">
+            <label for="">MySQL</label>
+            <input type="checkbox" name="skills" id="office365">
+            <label for="office365">Html</label>
+
+            <br> <br>
+            <!-- Years of Experience using select option -->
+            <label for="experience">Years of Experience</label>
+            <select name="experience" id="experience">
+                <option value="">Select Experience</option>
+                <option value="Fresher">Fresher</option>
+                <option value="1 year">1 Year</option>
+                <option value="2 years">2 Years</option>
+                <option value="3 years">3 Years</option>
+                <option value="4 years">4 Years</option>
+                <option value="10+ years">10+ Years</option>
+            </select>
+
+            <br> <br>
+            <!-- Cover letter using textarea -->
+            <label for="coverletter">Cover Letter</label>
+            <textarea name="Coverletter" id ="coverletter"
+            placeholder = "Type cover letter in 200 words."
+            rows="10" cols="50"></textarea>
+
+
+            <br> <br>
+            <!-- CV/Resume Upload using File Input -->
+            <label for="cv">Upload CV/Resume</label>
+            <input type="file" name="cv" id="cv"
+            accept=".pdf,.doc,.docx">
+
+            <br> <br>
+            <!-- Both Submit and Reset Button -->
+             <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+            
+        </form>
+
+    </body>
+</html>
