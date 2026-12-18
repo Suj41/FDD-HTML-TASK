@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+</head>
+<body>
+    <h1>Job Application Form</h1>
+
+    <form action="#" method="post">
+        <!-- Full Name -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <!-- Contact Number -->
+        <label for="contact">Contact Number:</label><br>
+        <input type="tel" id="contact" name="contact" required><br><br>
+
+        <!-- Email Address -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- Province (Select Option) -->
+        <label for="province">Province:</label><br>
+        <select id="province" name="province" required>
+            <option value="">-- Select Province --</option>
+            <option value="koshi">Koshi Province</option>
+            <option value="madhesh">Madhesh Province</option>
+            <option value="bagmati">Bagmati Province</option>
+            <option value="gandaki">Gandaki Province</option>
+            <option value="lumbini">Lumbini Province</option>
+            <option value="karnali">Karnali Province</option>
+            <option value="sudurpashchim">Sudurpashchim Province</option>
+        </select><br><br>
+
+        <!-- Gender (Radio Button) -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit Application</button>
+    </form>
+</body>
+</html>
