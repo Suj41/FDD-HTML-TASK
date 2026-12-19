@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+</head>
+
+<body>
+    <!-- Page Header: Job Application Form Title and Instructions -->
+    <header>
+        <h1>Job Application Form</h1>
+        <p>Please complete all the required fields accurately before submitting your application.</p>
+        <p><strong>Note:</strong> Fields marked with <strong>*</strong> are required.</p>
+    </header>
+
+    <!-- Main Job Application Form with File Upload Support -->
+    <main>
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <!-- Section 1: Personal Information -->
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <div>
+                    <label for="full-name">Full Name *:</label><br>
+                    <input type="text" id="full-name" name="full-name" placeholder="Enter your full name"
+                        autocomplete="name" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="contact-number">Contact Number *:</label><br>
+                    <input type="tel" id="contact-number" name="contact-number" inputmode="numeric" autocomplete="tel" pattern="[0-9]{10}"
+                        title="Please enter a valid 10-digit contact number" placeholder="e.g., 98XXXXXXXX" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="email">Email Address *:</label><br>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="province">Province *:</label><br>
+                    <select id="province" name="province" required>
+                        <option value="" disabled selected>-- Select a Province --</option>
+                        <option value="koshi">Koshi Province</option>
+                        <option value="madhesh">Madhesh Province</option>
+                        <option value="bagmati">Bagmati Province</option>
+                        <option value="gandaki">Gandaki Province</option>
+                        <option value="lumbini">Lumbini Province</option>
+                        <option value="karnali">Karnali Province</option>
+                        <option value="sudurpashchim">Sudurpashchim Province</option>
+                    </select>
+                </div>
+                <br>
+
+                <!-- Gender Selection using Radio Buttons -->
+                <fieldset>
+                    <legend>Gender *:</legend>
+
+                    <input type="radio" id="gender-male" name="gender" value="male" required>
+                    <label for="gender-male">Male</label>
+
+                    <input type="radio" id="gender-female" name="gender" value="female">
+                    <label for="gender-female">Female</label>
+
+                    <input type="radio" id="gender-other" name="gender" value="other">
+                    <label for="gender-other">Other</label>
+                </fieldset>
+            </fieldset>
+            <br>
+
+            <!-- Section 2: Qualifications and Experience -->
+            <fieldset>
+                <legend>Qualifications and Experience</legend>
+
+                <div>
+                    <label for="education-level">Education Level *:</label><br>
+                    <select id="education-level" name="education-level" required>
+                        <option value="" disabled selected>-- Select Education Level --</option>
+                        <option value="high-school">High School / +2 / SEE</option>
+                        <option value="bachelor">Bachelor's Degree</option>
+                        <option value="master">Master's Degree</option>
+                        <option value="doctorate">Doctorate / PhD</option>
+                    </select>
+                </div>
+                <br>
+
+                <!-- Skills Selection using Checkboxes -->
+                <fieldset>
+                    <legend>Skills:</legend>
+
+                    <input type="checkbox" id="skill-html-css" name="skills" value="html_css">
+                    <label for="skill-html-css">HTML/CSS</label><br>
+
+                    <input type="checkbox" id="skill-javascript" name="skills" value="javascript">
+                    <label for="skill-javascript">JavaScript</label><br>
+
+                    <input type="checkbox" id="skill-python" name="skills" value="python">
+                    <label for="skill-python">Python</label><br>
+
+                    <input type="checkbox" id="skill-database" name="skills" value="database">
+                    <label for="skill-database">Database Management</label><br>
+
+                    <input type="checkbox" id="skill-communication" name="skills" value="communication">
+                    <label for="skill-communication">Communication Skills</label><br>
+
+                    <input type="checkbox" id="skill-project-management" name="skills" value="project_management">
+                    <label for="skill-project-management">Project Management</label><br>
+
+                    <input type="checkbox" id="skill-other" name="skills" value="other">
+                    <label for="skill-other">Other</label>
+                </fieldset>
+                <br>
+
+                <div>
+                    <label for="experience">Years of Experience *:</label><br>
+                    <select id="experience" name="experience" required>
+                        <option value="" disabled selected>-- Select Years of Experience --</option>
+                        <option value="0">Fresher / less than 1 year</option>
+                        <option value="1-2">1-2 years</option>
+                        <option value="3-5">3-5 years</option>
+                        <option value="6-10">6-10 years</option>
+                        <option value="10+">More than 10 years</option>
+                    </select>
+                </div>
+            </fieldset>
+            <br>
+
+            <!-- Section 3: Additional Documents -->
+            <fieldset>
+                <legend>Additional Documents</legend>
+
+                <div>
+                    <label for="cover-letter">Cover Letter *:</label><br>
+                    <textarea id="cover-letter" name="cover-letter" rows="6" cols="50"
+                        placeholder="Write a brief cover letter explaining your interest in the position and why you are a suitable candidate."
+                        required></textarea>
+                </div>
+                <br>
+
+                <div>
+                    <label for="cv-upload">CV / Resume Upload (PDF, DOCX, DOC) *:</label><br>
+                    <input type="file" id="cv-upload" name="cv-resume" accept=".pdf,.docx,.doc" required>
+                </div>
+            </fieldset>
+            <br>
+
+            <!-- Form Submission and Reset Buttons -->
+            <div>
+                <button type="submit">Submit Application</button>
+                <button type="reset">Reset Form</button>
+            </div>
+
+        </form>
+    </main>
+</body>
+
+</html>
