@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <!-- Create a employee form. Form should include name, contact, email, address, gender(type radio), education(Select-option), skills(checkbox), experience(select-option), cover letter(text area) and cv(file) -->
+
+        <h1>Job Application Form</h1>
+
+        <form action="response.html" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" placeholder="ABC DEF" required>
+            <br>
+            <br>
+            <label for="contact">Contact:</label>
+            <input type="tel" name="contact" id="contact" pattern="[0-9]{10}" placeholder="98000000000" required>
+            <br>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="def@gmail.com" required>
+            <br>
+            <br>
+            <label for="province">Province:</label>
+            <select name="" id="">
+                <option value=""disabled selected> Select Province </option>
+                <option value=" Koshi Province "> Koshi Province </option>
+                <option value=" Madhesh Province "> Madesh Province </option>
+                <option value=" Bagmati Province "> Bagmati Province </option>
+                <option value=" Gandaki Province "> Gandaki Province </option>
+                <option value=" Lumbini Province "> Lumbini Province </option>
+                <option value=" Karnali Province "> Karnali Province </option>
+                <option value=" Sudurpashchim Province "> Sudurpashchim Province </option>
+            </select>
+            <br>
+            <br>
+            <label for="address">Address:</label>
+            <input type="text" name="address" id="address" placeholder="Kathmandu,Nepal" required>
+            <br><br>
+            <label>Gender:</label>
+            <input type="radio" name="gender" id="Male" value="Male">
+            <label for="Male">Male</label>
+            <input type="radio" name="gender" id="Female" value="Female">
+            <label for="Female">Female</label>
+            <input type="radio" name="gender" id="Others" value="Others">
+            <label for="Others">Others</label>
+            <br>
+            <br>
+            <label for="education">Education:
+
+            </label>
+            <select name="" id="">
+                <option value=""disabled selected>Select Qualification</option>
+                <option value="No Qualification">No Qualification</option>
+                <option value="Ph.D">Ph.D</option>
+                <option value="Masters">Masters</option>
+                <option value="Bachelors">Bachelors</option>
+                <option value="High School">High School</option>
+            </select>
+            <br>
+            <br>
+            <label>Skills:</label>
+            <input type="checkbox" name="skills" id="python" value="Python">
+            <label for="python">Python</label>
+            <input type="checkbox" name="skills" id="mysql" value="MySQL">
+            <label for="mysql">MY SQL</label>
+            <input type="checkbox" name="skills" id="office365" value="Office 365">
+            <label for="office365">Office 365</label>
+            <br>
+            <br>
+            <label for="experience">Experience:</label>
+            <select name="" id="">
+                <option value=""disabled selected>Select Experience</option>
+                <option value="Less than 1 year">Less than 1 year</option>
+                <option value="1-3 years">1-3 years</option>
+                <option value="3-5 years">3-5 years</option>
+                <option value="5+ years">5+ years</option>
+            </select>
+            <br> 
+            <br>
+            <label for="coverletter">Cover Letter</label>
+            <br>
+            <textarea name="coverletter" id="coverletter" placeholder="Type input value"
+            rows="10" cols="50"></textarea>
+            <br>
+            <br>
+            <label for="file">CV:</label>
+            <input type="file" name="file" id="file" accept=".pdf, .png, .jpg" multiple>
+            <br>
+            <br>
+            <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+         </form>
+
+</body>
+</html>
