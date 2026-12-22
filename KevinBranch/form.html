@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Job Application Form</title>
+    </head>
+    <body>
+        <h1>Job Application Form</h1>
+        <h3>Please fill out all required fields below to submit your application.</h3>
+
+        <form action="" method="post">
+
+    <!-- 1. Full Name -->
+    <p>
+      <label for="fullname">Full Name:</label><br>
+      <input type="text" id="fullname" name="fullname" required>
+    </p>
+
+    <!-- 2. Contact Number -->
+    <p>
+      <label for="contact">Contact Number:</label><br>
+      <input type="tel" id="contact" name="contact" required>
+    </p>
+
+    <!-- 3. Email Address -->
+    <p>
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+
+    <!-- 4. Province (Select Option) -->
+    <p>
+      <label for="province">Province:</label><br>
+      <select id="province" name="province" required>
+        <option value="">-- Select Province --</option>
+        <option value="koshi">Koshi Province</option>
+        <option value="madhesh">Madhesh Province</option>
+        <option value="bagmati">Bagmati Province</option>
+        <option value="gandaki">Gandaki Province</option>
+        <option value="lumbini">Lumbini Province</option>
+        <option value="karnali">Karnali Province</option>
+        <option value="sudurpashchim">Sudurpashchim Province</option>
+      </select>
+    </p>
+
+    <!-- 5. Gender (Radio Button) -->
+    <p>
+      Gender:<br>
+      <label for="male">Male</label>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <br>
+
+      <label for="female">Female</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <br>
+
+      <label for="other">Other</label>
+      <input type="radio" id="other" name="gender" value="other">
+      
+    </p>
+
+    <!-- 6. Education Level (Select Option) -->
+    <p>
+      <label for="education">Education Level:</label><br>
+      <select id="education" name="education" required>
+        <option value="">-- Select Education Level --</option>
+        <option value="highschool">High School / +2</option>
+        <option value="diploma">Diploma</option>
+        <option value="bachelors">Bachelor's Degree</option>
+        <option value="masters">Master's Degree</option>
+        <option value="phd">PhD</option>
+      </select>
+    </p>
+
+    <!-- 7. Skills (Checkboxes) -->
+    <p>
+      Skills:<br>
+      <label for="html">HTML</label>
+      <input type="checkbox" id="html" name="skills" value="HTML">
+      <br>
+
+      <label for="css">CSS</label>
+      <input type="checkbox" id="css" name="skills" value="CSS">
+      <br>
+
+      <label for="js">JavaScript</label>
+      <input type="checkbox" id="js" name="skills" value="JavaScript">
+      <br>
+
+      <label for="git">Git</label>
+      <input type="checkbox" id="git" name="skills" value="Git">
+      
+    </p>
+
+    <!-- 8. Years of Experience (Select Option) -->
+    <p>
+      <label for="experience">Years of Experience:</label><br>
+      <select id="experience" name="experience" required>
+        <option value="">-- Select Experience --</option>
+        <option value="0">0 Years (Fresher)</option>
+        <option value="1-2">1 - 2 Years</option>
+        <option value="3-5">3 - 5 Years</option>
+        <option value="5+">5+ Years</option>
+      </select>
+    </p>
+
+    <!-- 9. Cover Letter (Textarea) -->
+    <p>
+      <label for="coverletter">Cover Letter:</label><br>
+      <textarea id="coverletter" name="coverletter" rows="5" cols="40" required></textarea>
+    </p>
+
+    <!-- 10. CV/Resume Upload (File Input) -->
+    <p>
+      <label for="resume">CV/Resume Upload:</label><br>
+      <input type="file" id="resume" name="resume" required>
+    </p>
+
+    <!-- Submit and Reset Buttons -->
+    <p>
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </p>
+
+  </form>
+    </body>
+</html>
